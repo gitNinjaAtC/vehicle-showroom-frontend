@@ -1,0 +1,100 @@
+/* Page background */
+.page-container {
+  min-height: 100vh;
+  background: var(--color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Card */
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Title */
+.auth-title {
+  text-align: center;
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.form-control {
+  height: 44px;
+  font-size: 15px;
+  border-radius: 6px;
+}
+
+/* Error text */
+.text-danger {
+  font-size: 0.85rem;
+}
+
+/* Password strength */
+.strength {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  border-radius: 6px;
+  font-weight: 500;
+  padding: 10px 0;
+}
+.btn-primary,
+.btn-outline-primary {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%; /* keeps UI clean, prevents oddly placed buttons */
+  max-width: 300px; /* optional limit */
+}
+
+.btn-primary:hover {
+  background-color: color-mix(in srgb, var(--color-primary) 85%, black 15%);
+  border-color: color-mix(in srgb, var(--color-primary) 85%, black 15%);
+}
+
+/* Terms checkbox */
+.form-check-label {
+  font-size: 0.9rem;
+}
+
+/* Links */
+.auth-links {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.auth-links a {
+  color: var(--color-primary);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.auth-links a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 575.98px) {
+  .auth-card {
+    padding: 22px;
+  }
+  .auth-title {
+    font-size: 1.45rem;
+  }
+}

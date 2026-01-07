@@ -1,0 +1,90 @@
+<app-navbar></app-navbar>
+<div class="container" style="margin-top: 100px">
+  <div class="row mb-4">
+    <div class="col-md-6">
+      <h2 class="mb-0">My Bookings</h2>
+    </div>
+    <div class="col-md-6 text-md-end">
+      <p class="text-muted mb-0" *ngIf="!loading && bookings.length > 0">
+        Total Bookings: <span class="fw-bold text-primary">{{ bookings.length }}</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- Loading -->
+  <div *ngIf="loading" class="text-center py-5">
+    <div class="spinner-border text-primary" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <p class="text-muted mt-3">Loading your bookings...</p>
+  </div>
+
+  <!-- No bookings -->
+  <div
+    *ngIf="!loading && bookings.length === 0"
+    class="alert alert-info alert-dismissible fade show"
+    role="alert"
+  >
+    <i class="bi bi-info-circle"></i> You have not made any bookings yet.
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+
+  <!-- Bookings table -->
+  <div *ngIf="!loading && bookings.length > 0" class="table-responsive">
+    <table class="table table-bordered table-hover align-middle">
+      <thead class="table-light">
+        <tr>
+          <th style="width: 5%">#</th>
+          <th style="width: 25%">Vehicle</th>
+          <th style="width: 15%">Date</th>
+          <th style="width: 12%">Time</th>
+          <th style="width: 15%">Status</th>
+          <th style="width: 28%">Booked On</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let booking of bookings; let i = index" class="fade-in">
+          <td class="text-muted fw-semibold">{{ i + 1 }}</td>
+
+          <!-- Vehicle Name -->
+          <td>
+            <div class="fw-semibold text-dark">{{ booking.vehicleName }}</div>
+            <small class="text-muted" *ngIf="booking.vehicleModel">
+              {{ booking.vehicleModel }}
+            </small>
+          </td>
+
+          <td>
+            <span class="badge bg-light text-dark">
+              {{ booking.bookingDate | date : 'MMM dd, yyyy' }}
+            </span>
+          </td>
+
+          <td>
+            <span class="badge bg-light text-dark">
+              {{ booking.bookingTime }}
+            </span>
+          </td>
+
+          <td>
+            <span
+              class="badge"
+              [ngClass]="{
+                'bg-warning text-dark': booking.status === 'Pending',
+                'bg-success': booking.status === 'Confirmed',
+                'bg-danger': booking.status === 'Cancelled'
+              }"
+            >
+              {{ booking.status }}
+            </span>
+          </td>
+
+          <td>
+            <small class="text-muted">{{ booking.createdAt | date : 'MMM dd, yyyy ' }}</small>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

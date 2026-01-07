@@ -1,0 +1,322 @@
+<div>
+  <!-- Add / Cancel Button -->
+  <div class="mb-4">
+    <button class="btn btn-primary" (click)="toggleAddForm()">
+      <i class="bi" [ngClass]="showAddForm ? 'bi-x-circle' : 'bi-plus-circle'"></i>
+      {{ showAddForm ? 'Cancel' : 'Add Vehicle' }}
+    </button>
+  </div>
+
+  <!-- Add / Edit Vehicle Form -->
+  <div *ngIf="showAddForm" #vehicleFormSection class="card border-0 shadow-sm mb-4">
+    <div class="card-body">
+      <h5 class="fw-bold mb-4">
+        {{ isEditMode ? 'Update Vehicle' : 'Add New Vehicle' }}
+      </h5>
+
+      <form (ngSubmit)="submitVehicle()">
+        <!-- ================= BASIC INFO ================= -->
+        <h6 class="fw-bold">Basic Information</h6>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label small">Vehicle Name</label>
+            <input class="form-control" [(ngModel)]="vehicleForm.name" name="name" required />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label small">Model</label>
+            <input class="form-control" [(ngModel)]="vehicleForm.model" name="model" />
+          </div>
+
+          <div class="col-md-3">
+            <label class="form-label small">Year</label>
+            <input type="number" class="form-control" [(ngModel)]="vehicleForm.year" name="year" />
+          </div>
+
+          <div class="col-md-3">
+            <label class="form-label small">Price</label>
+            <input
+              type="number"
+              class="form-control"
+              [(ngModel)]="vehicleForm.price"
+              name="price"
+            />
+          </div>
+
+          <div class="col-md-3">
+            <label class="form-label small">Currency</label>
+            <input class="form-control" [(ngModel)]="vehicleForm.currency" name="currency" />
+          </div>
+
+          <div class="col-md-3">
+            <label class="form-label small">Age in Showroom</label>
+            <input
+              class="form-control"
+              [(ngModel)]="vehicleForm.ageInShowroom"
+              name="ageInShowroom"
+            />
+          </div>
+
+          <div class="col-md-3">
+            <label class="form-label small">In Stock</label>
+            <select class="form-select" [(ngModel)]="vehicleForm.inStock" name="inStock">
+              <option [ngValue]="true">Yes</option>
+              <option [ngValue]="false">No</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- ================= DESCRIPTIONS ================= -->
+        <h6 class="fw-bold mt-4">Descriptions</h6>
+
+        <div class="mb-3">
+          <label class="form-label small">Short Description</label>
+          <textarea
+            class="form-control"
+            rows="2"
+            [(ngModel)]="vehicleForm.shortDescription"
+            name="shortDescription"
+          ></textarea>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label small">Detailed Description</label>
+          <textarea
+            class="form-control"
+            rows="3"
+            [(ngModel)]="vehicleForm.detailedDescription"
+            name="detailedDescription"
+          ></textarea>
+        </div>
+
+        <!-- ================= IMAGES & FEATURES ================= -->
+        <h6 class="fw-bold mt-4">Images & Features</h6>
+
+        <div class="mb-3">
+          <label class="form-label small">Image URLs</label>
+          <input
+            class="form-control"
+            placeholder="Comma separated URLs"
+            [(ngModel)]="vehicleForm.images"
+            name="images"
+          />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label small">Features</label>
+          <input
+            class="form-control"
+            placeholder="Comma separated"
+            [(ngModel)]="vehicleForm.features"
+            name="features"
+          />
+        </div>
+
+        <!-- ================= SPECIFICATIONS ================= -->
+        <h6 class="fw-bold mt-4">Specifications</h6>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Engine"
+              [(ngModel)]="vehicleForm.specification.engine"
+              name="engine"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Power"
+              [(ngModel)]="vehicleForm.specification.power"
+              name="power"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Torque"
+              [(ngModel)]="vehicleForm.specification.torque"
+              name="torque"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Fuel Type"
+              [(ngModel)]="vehicleForm.specification.fuelType"
+              name="fuelType"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Transmission"
+              [(ngModel)]="vehicleForm.specification.transmission"
+              name="transmission"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Mileage"
+              [(ngModel)]="vehicleForm.specification.mileage"
+              name="mileage"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Top Speed"
+              [(ngModel)]="vehicleForm.specification.topSpeed"
+              name="topSpeed"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Acceleration"
+              [(ngModel)]="vehicleForm.specification.acceleration"
+              name="acceleration"
+            />
+          </div>
+          <div class="col-md-2">
+            <input
+              type="number"
+              class="form-control"
+              placeholder="Seating"
+              [(ngModel)]="vehicleForm.specification.seating"
+              name="seating"
+            />
+          </div>
+          <div class="col-md-3">
+            <input
+              class="form-control"
+              placeholder="Body Type"
+              [(ngModel)]="vehicleForm.specification.bodyType"
+              name="bodyType"
+            />
+          </div>
+          <div class="col-md-3">
+            <input
+              class="form-control"
+              placeholder="Drivetrain"
+              [(ngModel)]="vehicleForm.specification.drivetrain"
+              name="drivetrain"
+            />
+          </div>
+        </div>
+
+        <!-- ================= DIMENSIONS ================= -->
+        <h6 class="fw-bold mt-4">Dimensions</h6>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Length"
+              [(ngModel)]="vehicleForm.dimension.length"
+              name="length"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Width"
+              [(ngModel)]="vehicleForm.dimension.width"
+              name="width"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Height"
+              [(ngModel)]="vehicleForm.dimension.height"
+              name="height"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Wheelbase"
+              [(ngModel)]="vehicleForm.dimension.wheelbase"
+              name="wheelbase"
+            />
+          </div>
+          <div class="col-md-4">
+            <input
+              class="form-control"
+              placeholder="Boot Space"
+              [(ngModel)]="vehicleForm.dimension.bootSpace"
+              name="bootSpace"
+            />
+          </div>
+        </div>
+
+        <!-- ================= ACTIONS ================= -->
+        <div class="d-flex gap-2 mt-4">
+          <button type="submit" class="btn btn-success">
+            {{ isEditMode ? 'Update Vehicle' : 'Add Vehicle' }}
+          </button>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            (click)="resetFormState(); showAddForm = false"
+          >
+            Cancel
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= VEHICLE GRID ================= -->
+  <div class="row g-4">
+    <div *ngFor="let vehicle of vehicles" class="col-12 col-sm-6 col-lg-4">
+      <div class="card border-0 shadow-sm h-100">
+        <img
+          *ngIf="vehicle.images.length"
+          [src]="vehicle.images[0]"
+          class="card-img-top"
+          style="height: 180px; object-fit: cover"
+        />
+
+        <div
+          *ngIf="!vehicle.images.length"
+          class="d-flex justify-content-center align-items-center bg-light"
+          style="height: 180px"
+        >
+          <i class="bi bi-car-front fs-1 text-muted"></i>
+        </div>
+
+        <div class="card-body">
+          <h5 class="fw-bold">{{ vehicle.name }}</h5>
+          <p class="text-muted small">{{ vehicle.model || '—' }}</p>
+
+          <span class="badge" [ngClass]="vehicle.inStock ? 'bg-success' : 'bg-danger'">
+            {{ vehicle.inStock ? 'In Stock' : 'Out of Stock' }}
+          </span>
+
+          <div class="d-flex gap-2 mt-3">
+            <button
+              class="btn btn-outline-primary btn-sm flex-grow-1"
+              (click)="editVehicle(vehicle)"
+            >
+              Edit
+            </button>
+            <button
+              class="btn btn-outline-danger btn-sm flex-grow-1"
+              (click)="deleteVehicle(vehicle.id)"
+            >
+              Delete
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= EMPTY STATE ================= -->
+  <div *ngIf="vehicles.length === 0" class="text-center py-5">
+    <i class="bi bi-car-front fs-1 text-muted"></i>
+    <p class="text-muted mt-2">No vehicles found</p>
+  </div>
+</div>

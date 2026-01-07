@@ -1,0 +1,58 @@
+<app-navbar></app-navbar>
+<div class="container-fluid" style="padding-top: 120px; min-height: 100vh">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6 col-md-8 col-sm-10">
+        <div class="card shadow-sm p-4">
+          <h4 class="mb-3 text-center">Booking</h4>
+
+          <form (ngSubmit)="submitBooking()" #bookingForm="ngForm">
+            <!-- Date -->
+            <div class="mb-4">
+              <label class="form-label fw-semibold mb-3">Select Date</label>
+              <input
+                type="date"
+                class="form-control form-control-lg"
+                required
+                [(ngModel)]="bookingDate"
+                name="bookingDate"
+                [min]="minDate"
+                [max]="maxDate"
+                style="
+                  padding: 12px 15px;
+                  font-size: 1rem;
+                  border: 2px solid #e0e0e0;
+                  border-radius: 8px;
+                  transition: all 0.3s ease;
+                "
+                (keydown)="$event.preventDefault()"
+              />
+            </div>
+
+            <!-- Time -->
+            <div class="mb-3">
+              <label class="form-label">Select Time</label>
+              <div class="d-flex flex-wrap gap-2">
+                <button
+                  *ngFor="let slot of timeSlots"
+                  type="button"
+                  class="btn"
+                  [class.btn-primary]="bookingTime === slot"
+                  [class.btn-outline-primary]="bookingTime !== slot"
+                  (click)="selectTime(slot)"
+                >
+                  {{ getFormattedTime(slot) }}
+                </button>
+              </div>
+              <input type="hidden" [(ngModel)]="bookingTime" name="bookingTime" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100" [disabled]="bookingForm.invalid">
+              Confirm Booking
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

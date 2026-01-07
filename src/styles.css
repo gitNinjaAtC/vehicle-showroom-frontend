@@ -1,1 +1,143 @@
-/* You can add global styles to this file, and also import other style files */
+/* Theme variables */
+:root {
+  --color-primary: #0056b3;
+  --color-secondary: #6c757d;
+  --color-success: #28a745;
+  --color-danger: #dc3545;
+  --color-bg: #f8f9fa;
+  --color-text: #212529;
+
+  --font-base-size: 16px;
+  --line-height: 1.5;
+  --container-max-width: 1140px;
+
+  /* spacing */
+  --section-padding-min: 15px;
+  --section-padding-max: 30px;
+  --card-gap: 15px;
+  --section-vertical-gap: 48px; /* between 40-60 */
+}
+
+/* Base */
+html,
+body {
+  height: 100%;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-size: var(--font-base-size);
+  line-height: var(--line-height);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Containers */
+.container {
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Sections: consistent padding */
+.section {
+  padding: var(--section-padding-max) 0;
+  margin-bottom: var(--section-vertical-gap);
+}
+
+/* Buttons (primary / outline / secondary) */
+.btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: color-mix(in srgb, var(--color-primary) 85%, black 15%);
+  border-color: color-mix(in srgb, var(--color-primary) 85%, black 15%);
+  color: #fff;
+}
+
+.btn-outline-primary {
+  background: transparent;
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.btn-outline-primary:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* Secondary buttons */
+.btn-secondary {
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: #fff;
+}
+
+/* Badges */
+.badge-success {
+  background-color: var(--color-success);
+  color: #fff;
+}
+.badge-danger {
+  background-color: var(--color-danger);
+  color: #fff;
+}
+
+/* Cards */
+.card {
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(33, 37, 41, 0.06);
+  margin: var(--card-gap);
+  background: #fff;
+  color: var(--color-text);
+}
+
+/* Navbar (simple) */
+/* .navbar {
+  background: #fff;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(33, 37, 41, 0.06);
+} */
+.navbar .brand {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Landing hero tweaks to respect theme */
+.landing-container .title {
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+.landing-container .subtitle {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Grid spacing for showroom cards (responsive) */
+.showroom-grid {
+  display: grid;
+  gap: var(--card-gap);
+  grid-template-columns: repeat(1, 1fr);
+}
+@media (min-width: 576px) {
+  .showroom-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 992px) {
+  .showroom-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Utility small */
+.text-muted {
+  color: var(--color-secondary);
+}
+
+/* Keep small vertical spacing utility */
+.v-gap {
+  margin-top: 12px;
+  margin-bottom: 12px;
+}

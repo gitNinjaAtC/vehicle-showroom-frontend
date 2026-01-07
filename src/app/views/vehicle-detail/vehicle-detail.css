@@ -1,0 +1,110 @@
+:root {
+  --color-primary: #0056b3;
+  --color-secondary: #6c757d;
+  --color-success: #28a745;
+  --color-danger: #dc3545;
+  --bg: #f8f9fa;
+  --text: #212529;
+}
+
+.vehicle-detail-page {
+  color: var(--text);
+  background: var(--bg);
+  min-height: 100vh;
+  padding-top: 34px;
+  padding-bottom: 50px;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.hero-carousel {
+  height: 500px;
+}
+.hero-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+/* Overlay with title */
+.hero-overlay {
+  position: absolute;
+  top: 18px;
+  left: 0;
+  right: 0;
+  color: #fff;
+  pointer-events: none;
+}
+.vehicle-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+.vehicle-subtext {
+  color: rgba(255, 255, 255, 0.95);
+}
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+  pointer-events: none;
+}
+
+.quick-and-specs {
+  margin-top: 30px;
+}
+.card {
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 24px;
+}
+.spec-row {
+  display: contents;
+}
+.spec-key {
+  color: var(--color-secondary);
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.spec-val {
+  text-align: right;
+  color: var(--text);
+}
+
+@media (max-width: 991px) {
+  .spec-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-overlay {
+    padding: 12px;
+    top: 12px;
+  }
+  .hero-carousel,
+  .hero-img {
+    height: 320px;
+  }
+}
+
+.badge-success {
+  background: var(--color-success);
+  color: #fff;
+  padding: 0.35em 0.65em;
+  border-radius: 0.35rem;
+}
+.badge-danger {
+  background: var(--color-danger);
+  color: #fff;
+  padding: 0.35em 0.65em;
+  border-radius: 0.35rem;
+}

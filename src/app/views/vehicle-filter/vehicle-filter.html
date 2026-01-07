@@ -1,0 +1,44 @@
+<section class="mb-4">
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <div class="row align-items-center g-3">
+        <div class="col-md-4">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Search vehicles..."
+            [(ngModel)]="search"
+            [disabled]="isLoading"
+          />
+        </div>
+
+        <div class="col-md-3">
+          <select class="form-control" [(ngModel)]="stock" [disabled]="isLoading">
+            <option value="all">All Vehicles</option>
+            <option value="instock">In Stock Only</option>
+            <option value="soldout">Sold Out</option>
+          </select>
+        </div>
+
+        <div class="col-md-3">
+          <select class="form-control" [(ngModel)]="sort" [disabled]="isLoading">
+            <option value="pricelow">Price: Low to High</option>
+            <option value="pricehigh">Price: High to Low</option>
+          </select>
+        </div>
+
+        <div class="col-md-2">
+          <button class="btn btn-primary w-100" (click)="applyFilters()" [disabled]="isLoading">
+            <span
+              *ngIf="isLoading"
+              class="spinner-border spinner-border-sm me-2"
+              role="status"
+              aria-hidden="true"
+            ></span>
+            {{ isLoading ? 'Loading...' : 'Apply' }}
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

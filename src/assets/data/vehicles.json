@@ -1,0 +1,407 @@
+[
+  {
+    "id": 1,
+    "name": "Toyota Camry",
+    "model": "Hybrid LE",
+    "year": 2024,
+    "price": 2500000,
+    "currency": "INR",
+    "ageInShowroom": "3 months",
+    "inStock": true,
+    "shortDescription": "The Toyota Camry Hybrid combines luxury with fuel efficiency, featuring advanced safety systems and a spacious interior.",
+    "images": [
+      "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800&q=60",
+      "https://images.unsplash.com/photo-1657872737697-737a2d123ef2?w=800&q=60",
+      "https://images.unsplash.com/photo-1624578571415-09e9b1991929?w=800&q=60"
+    ],
+    "specifications": {
+      "engine": "2.5L Hybrid",
+      "power": "208 HP",
+      "torque": "221 Nm",
+      "fuelType": "Hybrid",
+      "transmission": "CVT Automatic",
+      "mileage": "23 km/l",
+      "topSpeed": "180 km/h",
+      "acceleration": "8.3 sec",
+      "seating": 5,
+      "bodyType": "Sedan",
+      "drivetrain": "FWD"
+    },
+    "dimensions": {
+      "length": "4885 mm",
+      "width": "1840 mm",
+      "height": "1445 mm",
+      "wheelbase": "2825 mm",
+      "bootSpace": "524 L"
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Lane Departure Warning",
+      "Touchscreen Infotainment",
+      "Apple CarPlay & Android Auto",
+      "Dual-zone Climate Control",
+      "8 Airbags"
+    ],
+    "detailedDescription": "The 2024 Toyota Camry Hybrid offers exceptional efficiency and luxury, blending smooth performance with advanced safety features."
+  },
+
+  {
+    "id": 2,
+    "name": "Honda Civic",
+    "model": "Sport Touring",
+    "year": 2023,
+    "price": 1800000,
+    "currency": "INR",
+    "ageInShowroom": "2 months",
+    "inStock": true,
+    "shortDescription": "Sporty compact sedan with turbocharged engine, sleek design, and modern technology features.",
+    "images": [
+      "https://images.unsplash.com/photo-1594070319944-7c0cbebb6f58?w=800&q=60",
+      "https://images.unsplash.com/photo-1610768207795-72169abdf0d4?w=800&q=60",
+      "https://images.unsplash.com/photo-1634737581963-5a22ba471961?w=800&q=60"
+    ],
+    "specifications": {
+      "engine": "1.5L Turbo",
+      "power": "180 HP",
+      "torque": "240 Nm",
+      "fuelType": "Petrol",
+      "transmission": "CVT Automatic",
+      "mileage": "17 km/l",
+      "topSpeed": "200 km/h",
+      "acceleration": "7.8 sec",
+      "seating": 5,
+      "bodyType": "Sedan",
+      "drivetrain": "FWD"
+    },
+    "dimensions": {
+      "length": "4656 mm",
+      "width": "1802 mm",
+      "height": "1416 mm",
+      "wheelbase": "2700 mm",
+      "bootSpace": "430 L"
+    },
+    "features": [
+      "Turbocharged Engine",
+      "Wireless CarPlay",
+      "Blind Spot Monitoring",
+      "Premium Speakers",
+      "Multi-angle Rear Camera"
+    ],
+    "detailedDescription": "The Honda Civic Sport Touring combines sportiness with refined comfort, offering strong performance and advanced cabin tech."
+  },
+
+  {
+    "id": 3,
+    "name": "BMW X5",
+    "model": "M Sport",
+    "year": 2024,
+    "price": 7500000,
+    "currency": "INR",
+    "ageInShowroom": "1 month",
+    "inStock": true,
+    "shortDescription": "Luxury SUV with powerful engine, premium interiors, and cutting-edge technology.",
+    "images": [
+      "https://images.unsplash.com/photo-1652453456487-f5be1b89a38b?w=800&q=60",
+      "https://images.unsplash.com/photo-1635089917414-6da790da8479?w=800&q=60",
+      "https://images.unsplash.com/photo-1652453456487-f5be1b89a38b?w=800&q=60"
+    ],
+    "specifications": {
+      "engine": "3.0L TwinPower Turbo",
+      "power": "335 HP",
+      "torque": "450 Nm",
+      "fuelType": "Petrol",
+      "transmission": "8-speed Automatic",
+      "mileage": "11 km/l",
+      "topSpeed": "243 km/h",
+      "acceleration": "5.5 sec",
+      "seating": 5,
+      "bodyType": "SUV",
+      "drivetrain": "AWD"
+    },
+    "dimensions": {
+      "length": "4935 mm",
+      "width": "2004 mm",
+      "height": "1745 mm",
+      "wheelbase": "2975 mm",
+      "bootSpace": "650 L"
+    },
+    "features": [
+      "Panoramic Sunroof",
+      "360° Camera",
+      "Gesture Controls",
+      "Adaptive Air Suspension",
+      "Harman Kardon Audio"
+    ],
+    "detailedDescription": "The BMW X5 M Sport is designed for performance and luxury, delivering dynamic driving with premium comfort."
+  },
+
+  {
+    "id": 4,
+    "name": "Mercedes-Benz C-Class",
+    "model": "C 220d",
+    "year": 2023,
+    "price": 5200000,
+    "currency": "INR",
+    "ageInShowroom": "6 months",
+    "inStock": true,
+    "shortDescription": "Elegant luxury sedan with refined performance, premium comfort, and intelligent features.",
+    "images": [
+      "https://images.unsplash.com/photo-1686562483617-3cf08d81e117?w=800&q=60",
+      "https://images.unsplash.com/photo-1687402346435-9ad65d1f87f9?w=800&q=60",
+      "https://images.unsplash.com/photo-1686562472684-f305deb11c92?w=800&q=60"
+    ],
+    "specifications": {
+      "engine": "2.0L Diesel",
+      "power": "194 HP",
+      "torque": "335 HP",
+      "fuelType": "Diesel",
+      "transmission": "9G-Tronic Automatic",
+      "mileage": "19 km/l",
+      "topSpeed": "240 km/h",
+      "acceleration": "6.9 sec",
+      "seating": 5,
+      "bodyType": "Sedan",
+      "drivetrain": "RWD"
+    },
+    "dimensions": {
+      "length": "4751 mm",
+      "width": "1820 mm",
+      "height": "1437 mm",
+      "wheelbase": "2865 mm",
+      "bootSpace": "455 L"
+    },
+    "features": [
+      "MBUX Infotainment",
+      "Ambient Lighting",
+      "Premium Leather Seats",
+      "Active Brake Assist",
+      "Voice Control"
+    ],
+    "detailedDescription": "The Mercedes C-Class sets the standard for modern luxury sedans, offering refinement, comfort, and top-tier safety technology."
+  },
+
+  {
+    "id": 5,
+    "name": "Hyundai Creta",
+    "model": "SX Executive",
+    "year": 2024,
+    "price": 1400000,
+    "currency": "INR",
+    "ageInShowroom": "2 weeks",
+    "inStock": false,
+    "shortDescription": "Popular compact SUV with spacious interiors, modern features, and excellent fuel efficiency.",
+    "images": [
+      "https://images.unsplash.com/photo-1748214547306-360d11024747?w=800&q=60",
+      "https://images.unsplash.com/photo-1611218236202-1858ad66ab5e?w=800&q=60",
+      "https://images.unsplash.com/photo-1748214547306-360d11024747?w=800&q=60"
+    ],
+    "specifications": {
+      "engine": "1.5L Petrol",
+      "power": "115 HP",
+      "torque": "143 Nm",
+      "fuelType": "Petrol",
+      "transmission": "IVT Automatic",
+      "mileage": "18 km/l",
+      "topSpeed": "165 km/h",
+      "acceleration": "12.0 sec",
+      "seating": 5,
+      "bodyType": "SUV",
+      "drivetrain": "FWD"
+    },
+    "dimensions": {
+      "length": "4300 mm",
+      "width": "1790 mm",
+      "height": "1635 mm",
+      "wheelbase": "2610 mm",
+      "bootSpace": "433 L"
+    },
+    "features": [
+      "10.25-inch Infotainment",
+      "Wireless Charging",
+      "Rear Parking Camera",
+      "Panoramic Sunroof",
+      "Ventilated Seats"
+    ],
+    "detailedDescription": "The Hyundai Creta is known for practicality and comfort, packed with features suitable for both city and highway drives."
+  },
+
+  {
+    "id": 6,
+    "name": "Mercedes-Benz C-Class",
+    "model": "C 220d",
+    "year": 2023,
+    "price": 5200000,
+    "currency": "INR",
+    "ageInShowroom": "6 months",
+    "inStock": true,
+    "shortDescription": "Elegant luxury sedan with refined performance, premium comfort, and intelligent features.",
+    "images": [
+      "https://images.unsplash.com/photo-1686562483617-3cf08d81e117?w=800&q=60",
+      "https://images.unsplash.com/photo-1687402346435-9ad65d1f87f9?w=800&q=60",
+      "https://images.unsplash.com/photo-1686562472684-f305deb11c92?w=800&q=60"
+    ],
+    "specifications": {
+      "engine": "2.0L Diesel",
+      "power": "194 HP",
+      "torque": "400 Nm",
+      "fuelType": "Diesel",
+      "transmission": "9G-Tronic",
+      "mileage": "19 km/l",
+      "topSpeed": "240 km/h",
+      "acceleration": "6.8 sec",
+      "seating": 5,
+      "bodyType": "Sedan",
+      "drivetrain": "RWD"
+    },
+    "dimensions": {
+      "length": "4751 mm",
+      "width": "1820 mm",
+      "height": "1437 mm",
+      "wheelbase": "2865 mm",
+      "bootSpace": "455 L"
+    },
+    "features": [
+      "Electric Sunroof",
+      "Wireless Smartphone Connectivity",
+      "360° Surround Camera",
+      "Burmester Audio",
+      "Smart Assist Safety"
+    ],
+    "detailedDescription": "A luxury sedan that delivers smooth performance, plush comfort, and top-notch German engineering."
+  },
+
+  {
+    "id": 7,
+    "name": "Toyota Camry",
+    "model": "Hybrid LE",
+    "year": 2024,
+    "price": 2500000,
+    "currency": "INR",
+    "ageInShowroom": "3 months",
+    "inStock": true,
+    "shortDescription": "The Toyota Camry Hybrid combines luxury with fuel efficiency, featuring advanced safety systems and a spacious interior.",
+    "images": [
+      "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800&q=60",
+      "https://images.unsplash.com/photo-1657872737697-737a2d123ef2?w=800&q=60",
+      "https://images.unsplash.com/photo-1624578571415-09e9b1991929?w=800&q=60"
+    ],
+    "specifications": {
+      "engine": "2.5L Hybrid",
+      "power": "208 HP",
+      "torque": "221 Nm",
+      "fuelType": "Hybrid",
+      "transmission": "CVT",
+      "mileage": "23 km/l",
+      "topSpeed": "180 km/h",
+      "acceleration": "8.2 sec",
+      "seating": 5,
+      "bodyType": "Sedan",
+      "drivetrain": "FWD"
+    },
+    "dimensions": {
+      "length": "4885 mm",
+      "width": "1840 mm",
+      "height": "1445 mm",
+      "wheelbase": "2825 mm",
+      "bootSpace": "524 L"
+    },
+    "features": [
+      "Adaptive Cruise",
+      "Lane Assist",
+      "Premium Audio",
+      "Touchscreen Display",
+      "Advanced Safety Features"
+    ],
+    "detailedDescription": "A top-tier hybrid luxury sedan combining refinement, power, and fuel efficiency."
+  },
+
+  {
+    "id": 8,
+    "name": "Honda Civic",
+    "model": "Sport Touring",
+    "year": 2023,
+    "price": 1800000,
+    "currency": "INR",
+    "ageInShowroom": "2 months",
+    "inStock": true,
+    "shortDescription": "Sporty compact sedan with turbocharged engine, sleek design, and modern technology features.",
+    "images": [
+      "https://images.unsplash.com/photo-1594070319944-7c0cbebb6f58?w=800&q=60",
+      "https://images.unsplash.com/photo-1610768207795-72169abdf0d4?w=800&q=60",
+      "https://images.unsplash.com/photo-1634737581963-5a22ba471961?w=800&q=60"
+    ],
+    "specifications": {
+      "engine": "1.5L Turbocharged Petrol",
+      "power": "176 HP",
+      "torque": "240 Nm",
+      "fuelType": "Petrol",
+      "transmission": "CVT",
+      "mileage": "17.5 km/l",
+      "topSpeed": "205 km/h",
+      "acceleration": "7.6 sec",
+      "seating": 5,
+      "bodyType": "Sedan",
+      "drivetrain": "FWD"
+    },
+    "dimensions": {
+      "length": "4656 mm",
+      "width": "1802 mm",
+      "height": "1416 mm",
+      "wheelbase": "2700 mm",
+      "bootSpace": "430 L"
+    },
+    "features": [
+      "Turbo Engine",
+      "Sport Mode",
+      "Large Infotainment Display",
+      "Driver Assist",
+      "Premium Sound"
+    ],
+    "detailedDescription": "A sporty sedan delivering a great mix of performance, style, and comfort."
+  },
+
+  {
+    "id": 9,
+    "name": "BMW X5",
+    "model": "M Sport",
+    "year": 2024,
+    "price": 7500000,
+    "currency": "INR",
+    "ageInShowroom": "1 month",
+    "inStock": true,
+    "shortDescription": "Luxury SUV with powerful engine, premium interiors, and cutting-edge technology.",
+    "images": [
+      "https://images.unsplash.com/photo-1652453456487-f5be1b89a38b?w=800&q=60",
+      "https://images.unsplash.com/photo-1635089917414-6da790da8479?w=800&q=60",
+      "https://images.unsplash.com/photo-1652453456487-f5be1b89a38b?w=800&q=60"
+    ],
+    "specifications": {
+      "engine": "3.0L Turbo Petrol",
+      "power": "340 HP",
+      "torque": "450 Nm",
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "mileage": "10.5 km/l",
+      "topSpeed": "243 km/h",
+      "acceleration": "5.4 sec",
+      "seating": 7,
+      "bodyType": "SUV",
+      "drivetrain": "AWD"
+    },
+    "dimensions": {
+      "length": "4935 mm",
+      "width": "2004 mm",
+      "height": "1745 mm",
+      "wheelbase": "2975 mm",
+      "bootSpace": "650 L"
+    },
+    "features": [
+      "Air Suspension",
+      "Large Touchscreen",
+      "Luxury Seats",
+      "Panoramic Glass Roof",
+      "Advanced Safety"
+    ],
+    "detailedDescription": "A premium SUV delivering power, luxury, and advanced technology in one bold package."
+  }
+]

@@ -1,0 +1,80 @@
+/* ================================
+   Vehicle Card Styles
+================================ */
+
+/* Card wrapper */
+.vehicle-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(33, 37, 41, 0.06);
+  box-shadow: 0 6px 18px rgba(33, 37, 41, 0.04);
+}
+
+/* Carousel / image */
+.vehicle-carousel img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Card body layout */
+.vehicle-card .card-body {
+  padding: 16px;
+  flex: 1; /* IMPORTANT: makes all cards same height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Price */
+.vehicle-price {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* Badges */
+.badge-success {
+  background-color: var(--color-success);
+  color: #fff;
+  padding: 0.35em 0.5em;
+  border-radius: 0.35rem;
+}
+
+.badge-danger {
+  background-color: var(--color-danger);
+  color: #fff;
+  padding: 0.35em 0.5em;
+  border-radius: 0.35rem;
+}
+
+/* Age badge */
+.age-badge {
+  background: rgba(0, 0, 0, 0.04);
+  color: var(--color-text);
+  padding: 0.25em 0.5em;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+/* Push button to bottom */
+.vehicle-card .btn-view-details {
+  /* KEY for equal height cards */
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.vehicle-card .btn-view-details:hover {
+  border: 2px solid #000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Mobile tweak */
+@media (max-width: 575.98px) {
+  .vehicle-carousel img {
+    height: 180px;
+  }
+}

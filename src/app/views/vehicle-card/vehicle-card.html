@@ -1,0 +1,45 @@
+<article class="card vehicle-card shadow">
+  <ngb-carousel
+    [interval]="3000"
+    [pauseOnHover]="true"
+    [showNavigationArrows]="true"
+    [showNavigationIndicators]="true"
+    class="vehicle-carousel"
+  >
+    @for (img of vehicle.images; track $index) {
+    <ng-template ngbSlide>
+      <img
+        [src]="img"
+        class="d-block w-100"
+        alt="{{ vehicle.name }}"
+        style="height: 250px; object-fit: cover"
+      />
+    </ng-template>
+    }
+  </ngb-carousel>
+
+  <div class="card-body">
+    <h5 class="card-title">{{ vehicle.name }}</h5>
+    <p class="card-text text-muted small">{{ vehicle.model }} ({{ vehicle.year }})</p>
+
+    <div class="mb-3 d-flex gap-2 align-items-center">
+      <span class="age-badge">{{ vehicle.ageInShowroom }}</span>
+
+      @if (vehicle.inStock) {
+      <span class="badge badge-success">In Stock</span>
+      } @else {
+      <span class="badge badge-danger">Sold Out</span>
+      }
+    </div>
+
+    <p class="card-text">{{ vehicle.shortDescription }}</p>
+
+    <p class="vehicle-price mb-3">
+      {{ vehicle.price | price }}
+    </p>
+
+    <button class="btn btn-view-details align-self-start" (click)="viewDetails()">
+      View Details
+    </button>
+  </div>
+</article>
