@@ -14,6 +14,10 @@ export class JwtInterceptor implements HttpInterceptor {
   constructor(private authService: AuthService) {}
 
   intercept(req: HttpRequest<any>, next: HttpHandler) {
+    if (req.url.includes('api.cloudinary.com')) {
+      return next.handle(req);
+    }
+
     const token = this.authService.getAccessToken();
 
     // If no token, do NOT attempt refresh
